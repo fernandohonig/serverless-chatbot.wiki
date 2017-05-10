@@ -34,10 +34,10 @@ If you have any questions, Feel free to reach out to me via:
 Our goal today is to have a running ChatBot in Slack, where we will be using mentioning the bot name (@) and getting a response in the same chat channel.
 
 In order to focus only on the important pieces for the workshop, we need you to complete the following pre-requisites, using the guides provided below:
-* [Install Serverless Framework 1.6.1](/fernandohonig/serverless-chatbot/wiki/Pre-Requisites#install-serverless-framework-161)
-* [Install nodejs v.7.6.x](/fernandohonig/serverless-chatbot/wiki/Pre-Requisites#install-nodejs-v76x)
-* [Create a Slack Team](/fernandohonig/serverless-chatbot/wiki/Pre-Requisites#create-a-slack-team)
-* [Create or use your current AWS Account](/fernandohonig/serverless-chatbot/wiki/Pre-Requisites#create-or-use-your-current-aws-account)
-* [Configure your AWS Keys in your working environment](/fernandohonig/serverless-chatbot/wiki/Pre-Requisites#configure-your-aws-keys-in-your-working-environment)
+* [Install Serverless Framework 1.6.1](/fernandohonig/serverless-chatbot/wiki/101-Pre-Requisites#install-serverless-framework-161)
+* [Install nodejs v.7.6.x](/fernandohonig/serverless-chatbot/wiki/101-Pre-Requisites#install-nodejs-v76x)
+* [Create a Slack Team](/fernandohonig/serverless-chatbot/wiki/101-Pre-Requisites#create-a-slack-team)
+* [Create or use your current AWS Account](/fernandohonig/serverless-chatbot/wiki/101-Pre-Requisites#create-or-use-your-current-aws-account)
+* [Configure your AWS Keys in your working environment](/fernandohonig/serverless-chatbot/wiki/101-Pre-Requisites#configure-your-aws-keys-in-your-working-environment)
 
 ---

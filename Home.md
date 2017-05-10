@@ -10,7 +10,7 @@ This wiki will help you to build a Serverless Chatbot during a 2hs workshop.
 
 ---
 
-### Translations (Unofficial)
+### Translations (Work in Progress)
 
 * [Spanish](/fernandohonig/serverless-chatbot/wiki/esp/Inicio)
 
@@ -20,7 +20,9 @@ This wiki will help you to build a Serverless Chatbot during a 2hs workshop.
 
 During this workshop, we will be working with the following, if this is the first time for you on these, don't worry!:
 
-* [The Serverless Framework](https://serverless.com/)
-* ![AWS Lambda](https://cdn.zapier.com/storage/services/9e5d4603975b5382952af253c12017fb.128x128.png)[AWS Lambda](https://aws.amazon.com/lambda/)
-* [AWS DynamoDB](https://aws.amazon.com/dynamodb/)
-* [Slack](https://slack.com/)
+* **[The Serverless Framework]**(https://serverless.com/)
+* **[AWS Lambda]**(https://aws.amazon.com/lambda/)
+* **[AWS DynamoDB]**(https://aws.amazon.com/dynamodb/)
+* **[Slack]**(https://slack.com/)
+
+If you have any questions, Feel free to reach out to me via **[LinkedIn]**(https://www.linkedin.com/in/fernandohonig/) or **[Twitter]**(https://twitter.com/fernandohonig/)

@@ -2,7 +2,7 @@
 
 ## Install nodejs v.7.6.x
 
-## Create a Slack Organization
+## Create a Slack Organization
 
 ## Create or use your current AWS Account
 

@@ -60,4 +60,6 @@ If you want to test you can run `aws s3 ls` and should return no errors.
 ## Create a Slack Team
 We highly recommend you to create a new Slack Organization, but in case you already have one, and the appropriate permissions to install apps, there is no real need.
 
-* To create a new Slack Team, navigate to this [URL](https://slack.com/create#email) and follow the required steps.
+* To create a new Slack Team, navigate to this [URL](https://slack.com/create#email) and follow the required steps and make sure to note down the Slack Team URL assigned to you.
+
+---

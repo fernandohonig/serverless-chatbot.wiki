@@ -2,13 +2,13 @@
 
 ## Resources
 
-* [Introduction](/a.-Introduction-to-Serverless)
-* [Design](/b.-Design)
-* [Build](/c.-Build)
+* [Introduction](/fernandohonig/serverless-chatbot/wiki/a.-Introduction-to-Serverless)
+* [Design](/fernandohonig/serverless-chatbot/wiki/b.-Design)
+* [Build](/fernandohonig/serverless-chatbot/wiki/c.-Build)
 
 ### Translations (Unofficial)
 
-* [Spanish](/esp/serverless-chatbot/wiki)
+* [Spanish](/fernandohonig/serverless-chatbot/wiki/esp/Inicio)
 
 ## Installing
 
